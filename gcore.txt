@@ -1,0 +1,9 @@
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-001.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-002.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-003.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-004.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-005.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-006.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-007.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-008.txt.gz
+https://gcore.jsdelivr.net/gh/bujeqla/deikas@prod/sitemap-009.txt.gz
